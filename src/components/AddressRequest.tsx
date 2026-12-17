@@ -35,6 +35,15 @@ function AddressRequest() {
     const [errors, setErrors] = useState<FormErrors>({});
     const rootRef = useRef<HTMLDivElement>(null);
 
+    // Page title (restored on leave so the home page keeps its own)
+    useEffect(() => {
+        const previousTitle = document.title;
+        document.title = 'Camille and Phouthasak is request contact info';
+        return () => {
+            document.title = previousTitle;
+        };
+    }, []);
+
     // Parallax: expose the scroll position as CSS variables (no re-renders)
     useEffect(() => {
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
