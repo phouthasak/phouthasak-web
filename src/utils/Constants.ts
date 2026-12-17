@@ -30,10 +30,10 @@ export const FUEL_CYCLE_DESCRIPTION: string = 'Work on the backend services that
 
 export const NAME_ONE: string = 'Phouthasak';
 export const NAME_TWO: string = 'Camille';
-export const ADDRESS_REQUEST_TITLE: string = 'Share Your Contacts';
+export const ADDRESS_REQUEST_TITLE: string = 'Share Your Contact Information';
 
 export const FORM_LEGEND_PERSON_ONE: string = 'Your Info';
-export const FORM_LEGEND_PERSON_TWO: string = 'Your Partner';
+export const FORM_LEGEND_PERSON_TWO: string = 'Your Partner (if applicable)';
 export const FORM_LEGEND_MAILING_ADDRESS: string = 'Mailing Address';
 
 export const FORM_LABEL_FIRST_NAME: string = 'First Name';
